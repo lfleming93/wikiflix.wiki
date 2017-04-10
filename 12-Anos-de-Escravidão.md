@@ -1,0 +1,17 @@
+# 12 Anos de Escravidão
+
+1841, Solomon Northup (Chiwetel Ejiofor) é um escravo liberto, que vive em paz ao lado da esposa e filhos. Um dia, após aceitar um trabalho que o leva a outra cidade, ele é sequestrado e acorrentado. Vendido como se fosse um escravo, Solomon precisa superar humilhações físicas e emocionais para sobreviver. Ao longo de doze anos ele passa por dois senhores, Ford (Benedict Cumberbatch) e Edwin Epps (Michael Fassbender), que, cada um à sua maneira, exploram seus serviços.
+
+## Informações Gerais
+
+**Ano de Lançamento:** 2013
+
+**Gênero:** Drama, Histórico
+
+**País de Origem:** Estados Unidos, Reino Unido
+
+**Diretor:** Steve McQueen
+
+**Poster:**
+
+![poster](https://upload.wikimedia.org/wikipedia/pt/d/dc/Twelve_Years_a_Slave.jpg)
