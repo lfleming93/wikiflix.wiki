@@ -12,4 +12,4 @@ Esta categoria reúne artigos sobre filmes distribuídos pelo Netflix.
 
 - [Elysium](Elysium)
 
-- [Menino do Pijama Listrado](Menino-do-Pijama-Listrado)
+- [O Menino do Pijama Listrado](O-Menino-do-Pijama-Listrado)
