@@ -8,7 +8,7 @@ Relato sobre as realidades por dentro do mundo da indústria pornô amadora e o 
 
 **Gênero:** Adulto
 
-**País de Origem:** Congo
+**País de Origem:** Estados Unidos
 
 **Diretor:** Jill Bauer
 
